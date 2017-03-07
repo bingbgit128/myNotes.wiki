@@ -1,1 +1,1 @@
-Welcome to the myNotes wiki!
+实打实大多
